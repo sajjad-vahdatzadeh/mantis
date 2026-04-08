@@ -24,7 +24,9 @@ Give it a plain-language task — it takes over your phone, completes it autonom
 
 Most "AI assistants" on Android are chatbots. MANTIS is different — it **operates your phone**.
 
-<img src="assets/screenshot.png" width="300" alt="MANTIS Home Screen" />
+<img src="assets/screenshot.png" width="270" alt="MANTIS Home Screen" />
+&nbsp;&nbsp;&nbsp;
+<img src="assets/screenshot-menu.png" width="270" alt="MANTIS Menu Open" />
 
 </div>
 
