@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🦗 MANTIS
+<img src="assets/logo.png" width="110" alt="MANTIS Logo" />
+
+# MANTIS
 
 ### Your phone. Your AI. No cloud.
 
@@ -21,6 +23,10 @@ Give it a plain-language task — it takes over your phone, completes it autonom
 ## What is MANTIS?
 
 Most "AI assistants" on Android are chatbots. MANTIS is different — it **operates your phone**.
+
+<img src="assets/screenshot.png" width="300" alt="MANTIS Home Screen" />
+
+</div>
 
 You type: *"Send a WhatsApp message to Mom saying I'll be home at 7"*  
 MANTIS opens WhatsApp, finds the conversation, types the message, and hits Send.  
